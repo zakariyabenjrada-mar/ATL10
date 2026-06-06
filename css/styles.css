@@ -1,2 +1,5 @@
-/* styles.css - personnalisation TDM-Classroom */
-body { font-family: 'Georgia', serif; }
+/* TDM-Classroom Custom Styles */
+body { font-family: Arial, sans-serif; background-color: #f8f9fa; }
+#acc { margin-top: 20px; }
+footer { margin-top: 40px; padding: 20px 0; }
+.jumbotron { min-height: 200px; display: flex; align-items: center; }
